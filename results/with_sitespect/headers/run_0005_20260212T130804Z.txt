@@ -1,0 +1,30 @@
+timestamp_utc: 2026-02-12T13:08:04Z
+scenario: with Sitespect
+run: 5
+ttfb_ms: 493.46
+final_url: https://tst.philips.com.sg/
+status_code: 200
+reason: OK
+response_headers:
+Date: Thu, 12 Feb 2026 13:08:03 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Content-Encoding: br
+Set-Cookie: SSLB=1; path=/; domain=.philips.com.sg; expires=Sat, 12-Feb-2028 13:13:03 GMT, SSID_WEa0=CQCW9x0OAAAAAACz0I1p6xKDCLPQjWkBAAAAAADfOFBts9CNaQBMXgBtAQM15isAs9CNaQEA; path=/; domain=.philips.com.sg; expires=Fri, 12-Feb-2027 13:08:03 GMT, SSSC_WEa0=1087.G7605964813059166955.1|93440.2876981; path=/; domain=.philips.com.sg, SSRT_WEa0=s9CNaQAAAA; path=/; domain=.philips.com.sg; expires=Fri, 12-Feb-2027 13:08:03 GMT, __cf_bm=WHcfpGto4i4diI0IMUrZbxisH_SLXrBLD1YGW7A_eNQ-1770901683-1.0.1.1-oxyBhO0lZPGLvAAjCjohPUS727qJWp1nCPMCYbBPWgPz1kjwRYmkT1jFPXFN8cCjom8y_tn1tathqK48EimbDDpecKCNU.2_ly.92pHVsrE; path=/; expires=Thu, 12-Feb-26 13:38:03 GMT; domain=.tst.philips.com.sg; HttpOnly; Secure; SameSite=None, user_country=NL; path=/; Secure, __cf_bm=YYQOw5uq75MQpzo13bZzVvDa4mQzEbAT7RmdKoQ0kTI-1770901683-1.0.1.1-Xvgj4.rlAUYchfgMasE7u1D8fYltLUJVfcbaqODAlDa40FJNqAao32WwuI3Jz3N_b10ySZY0OMLfaZxA.2Fq3qWAPMoLS0ZyRvTpFvyxi3U; path=/; expires=Thu, 12-Feb-26 13:38:03 GMT; domain=.tst.philips.com.sg; HttpOnly; Secure; SameSite=None, user_country=NL; path=/; Secure
+RTSS: 2-9-34
+x-xss-protection: 1; mode=block
+referrer-policy: strict-origin-when-cross-origin
+expires: Sat, 16 Aug 2025 12:07:32 GMT
+access-control-allow-origin: https://tst.philips.com.sg
+x-content-type-options: nosniff
+Age: 8315
+Cache-Control: private, max-age=0, proxy-revalidate, no-store, no-cache, must-revalidate
+cf-cache-status: DYNAMIC
+X-UA-Compatible: IE=Edge,chrome=1, IE=Edge,chrome=1
+Pragma: no-cache
+Strict-Transport-Security: max-age=31536000
+Content-Security-Policy: frame-ancestors "self" http://tst.philips.com.sg *.philips.com *.philips.com.sg https://philipsigtdpv.com
+X-Frame-Options: sameorigin
+Server: cloudflare
+CF-RAY: 9ccc4ffe5f1d6d1d-AMS

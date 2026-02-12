@@ -1,0 +1,27 @@
+timestamp_utc: 2026-02-12T13:07:43Z
+scenario: without Sitespect
+run: 2
+ttfb_ms: 391.83
+final_url: https://tst.philips.com.sg/
+status_code: 200
+reason: OK
+response_headers:
+Date: Thu, 12 Feb 2026 13:07:42 GMT
+Content-Type: text/html;charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Content-Encoding: br
+Set-Cookie: AWSALBTG=jRKPLAUKpbjdwNgSeb7uB1wKAQY5zH073PRmTlqE6IUnsDCpaUJO1vGzRxvv7RbzPN3cB2AsF2OLWlhOkYKtHpmXz0ol26sTHsbIJVxThqsOB7fVAULLO4QPgK6cAX4OxrJF3GIL+Tpq01hZFmeQkL/ZPyGGr5auWx6aKnSjgVto6HMU+/o=; Expires=Thu, 19 Feb 2026 13:07:42 GMT; Path=/, AWSALBTGCORS=jRKPLAUKpbjdwNgSeb7uB1wKAQY5zH073PRmTlqE6IUnsDCpaUJO1vGzRxvv7RbzPN3cB2AsF2OLWlhOkYKtHpmXz0ol26sTHsbIJVxThqsOB7fVAULLO4QPgK6cAX4OxrJF3GIL+Tpq01hZFmeQkL/ZPyGGr5auWx6aKnSjgVto6HMU+/o=; Expires=Thu, 19 Feb 2026 13:07:42 GMT; Path=/; SameSite=None; Secure, AWSALB=n4Q/7vN0qbD7pscLx6szbliIz9o7gvNiDqzCV3igXHAiIwd1hB3caH/KCsiVIx1iu1lJvNpUajeXadFRTwxfCF0ynZHMx7Q2SNGwCXZzi/pz4NCZ0FEukKYmlEB3; Expires=Thu, 19 Feb 2026 13:07:42 GMT; Path=/, AWSALBCORS=n4Q/7vN0qbD7pscLx6szbliIz9o7gvNiDqzCV3igXHAiIwd1hB3caH/KCsiVIx1iu1lJvNpUajeXadFRTwxfCF0ynZHMx7Q2SNGwCXZzi/pz4NCZ0FEukKYmlEB3; Expires=Thu, 19 Feb 2026 13:07:42 GMT; Path=/; SameSite=None; Secure, __cf_bm=vOCPUWDBe4SDvxjuPkqoKN6eUstVFGS8wMqQyURAeeA-1770901662-1.0.1.1-4q_DguRZOdELoLRfKUzVPTovUEGcikicY39kMizSdW8sKAbLTr2apKD7Ow_rawTYk.dA3PnlUlaAjn9W4_PYOZq21OXnk_pjMo3ccboSq2s; path=/; expires=Thu, 12-Feb-26 13:37:42 GMT; domain=.tst.philips.com.sg; HttpOnly; Secure; SameSite=None, user_country=NL; path=/; Secure
+referrer-policy: strict-origin-when-cross-origin
+expires: Fri, 13 Feb 2026 10:03:31 GMT
+last-modified: Thu, 12 Feb 2026 10:04:06 GMT
+access-control-allow-origin: https://tst.philips.com.sg
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+X-UA-Compatible: IE=Edge,chrome=1
+Strict-Transport-Security: max-age=31536000
+Content-Security-Policy: frame-ancestors "self" http://tst.philips.com.sg *.philips.com *.philips.com.sg https://philipsigtdpv.com
+X-Frame-Options: sameorigin
+Server: cloudflare
+CF-RAY: 9ccc4f7e29b3fb87-AMS
